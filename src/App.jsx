@@ -32,7 +32,7 @@ export default function App() {
       <div className="card">
         <h1>Drag & Drop Digits</h1>
         <p className="subtitle">
-          Drag the boxes to reorder the digits 0-9.
+          Drag the boxes to reorder the digits 0–9.
         </p>
 
         <div className="grid">
